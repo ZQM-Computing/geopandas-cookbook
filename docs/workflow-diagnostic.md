@@ -105,7 +105,7 @@ measurements or estimates, prioritized recommendations, and a separately scoped
 implementation proposal. Target delivery is five business days after kickoff and
 receipt of agreed inputs, subject to confirmed scope and availability.
 
-For a 20-minute fit call, contact [Alex Zelenski](mailto:alexzelenski@outlook.com)
+For a 20-minute fit call, contact [ZQM Computing](mailto:zqmcomputing@gmail.com)
 with the workflow, tools, frequency, and desired output. Confirm contracting
 identity, scope, and availability before issuing an agreement. Do not send credentials or client
 datasets in a public GitHub issue. Implementation and ongoing support are separate;
