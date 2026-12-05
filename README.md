@@ -14,6 +14,10 @@
 
 A **GeoPandas and Shapely cookbook for Python GIS and spatial data analysis**. Learn spatial joins, coordinate reference system (CRS) transformations, overlays, geometry validation, interpolation, and performance-aware vector workflows using synthetic datasets. It is designed for Python developers, GIS analysts, and data engineers; confirm geometry validity, CRS units, library versions, and dataset scale before applying a pattern to production data.
 
+## GIS consulting
+
+These patterns come from real client work. Alex Zelenski — a GIS consultant in New Smyrna Beach, Florida, operating as ZQM Computing — offers PostGIS/QGIS development, spatial ETL, parcel wetland and flood screening, and workflow QA for engineering and environmental teams in Volusia County and beyond. Learn more: https://zqmlabs.com/computing/gis-consulting-new-smyrna-beach/
+
 ## Repository role and status
 
 **Status:** Active, public.
