@@ -150,6 +150,31 @@ The 10M and especially 50M runs require substantial RAM for the GeoSeries and sp
 - Parquet/GeoParquet round-trips with `pyarrow`
 - Dask-GeoPandas sketch for out-of-core workflows
 
+## Coordinate reference systems and spatial semantics
+
+CRS and measurement assumptions are explicit in the workflow contracts and examples. Check source CRS, units, axis order, geometry validity, and transformation choices before spatial joins, overlays, interpolation, or area/distance calculations. A successful reprojection or geometry operation does not establish positional accuracy, legal boundaries, or environmental conditions.
+
+## Data provenance and licensing
+
+The cookbook's examples and evaluation harness use synthetic, deterministic fixtures. The shareable spatial-story demonstration is explicitly illustrative and does not represent observed Earth changes. The environmental exhibit handoff demonstrates a technical workflow, not a completed client engagement or a field/regulatory determination. Real-data use requires separate source rights, retrieval dates, CRS, uncertainty, and validation evidence. Repository code is MIT-licensed; GeoPandas, Shapely, other dependencies, and external data retain their own terms.
+
+## Performance and operational limits
+
+The scale benchmark records results for its stated synthetic workload and environment; it is not a general throughput or memory guarantee. Performance depends on feature count, geometry complexity, CRS, spatial-index behavior, data layout, dependency versions, and hardware. CI validates documented bounded examples and tests, not every production dataset or deployment.
+
+## Security
+
+Treat input datasets, file paths, and generated artifacts as untrusted. Review scripts and output destinations before execution; preserve source data and avoid committing private datasets, credentials, or identifiable personal information. Model-agnostic evaluation fixtures do not call models or ingest private photos. Report vulnerabilities through [SECURITY.md](SECURITY.md), not a public issue.
+
+## Relationships
+
+- **Complementary processing patterns:** [GDAL/OGR cookbook](https://github.com/ZQM-Computing/gdal-cookbook), [DuckDB Spatial cookbook](https://github.com/ZQM-Computing/duckdb-spatial-cookbook), and [PostGIS cookbook](https://github.com/ZQM-Computing/postgis-cookbook) cover adjacent stages; they are independently maintained and are not runtime dependencies.
+- **Portfolio index:** [geospatial-cookbooks](https://github.com/ZQM-Computing/geospatial-cookbooks) indexes the pattern repositories.
+
+## Maintenance
+
+Maintained by ZQM Computing. See the [roadmap](docs/PRODUCT_ROADMAP.md) and current CI workflow for scope and commit-specific evidence. Benchmark figures and runtime-validation claims apply only to the documented fixture, dependency versions, and execution environment; revalidate after material changes.
+
 ## Contributing
 
 See [CONTRIBUTING.md](https://github.com/ZQM-Computing/geopandas-cookbook/blob/main/CONTRIBUTING.md). Report security issues to <zqmcomputing@gmail.com> — please do not open a public issue for those.
