@@ -113,7 +113,7 @@ package to install.
 geopandas-cookbook/
 ├── examples/
 │   ├── 01-spatial-joins/run.py
-│   └── ... (one run.py per pattern, 12 total)
+│   └── ... (one run.py per pattern, 13 total)
 ├── tests/
 │   └── test_patterns.py     # syntax checks for every example
 ├── pyproject.toml
@@ -126,7 +126,7 @@ geopandas-cookbook/
 
 ```bash
 pip install pytest
-pytest            # verifies all 12 examples exist, compile, and execute
+pytest            # verifies all 13 examples exist, compile, and execute
 ```
 
 CI runs syntax and example smoke tests on every push and pull request. Examples use synthetic data; the PostGIS example skips unless `GEOPANDAS_POSTGIS_URL` is set. Optional interactive maps require `pip install -e '.[interactive]'`.
