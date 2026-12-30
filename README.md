@@ -12,7 +12,6 @@
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg) ![GitHub](https://img.shields.io/github/stars/ZQM-Computing/geopandas-cookbook?style=social)
 [![CI](https://github.com/ZQM-Computing/geopandas-cookbook/actions/workflows/ci.yml/badge.svg)](https://github.com/ZQM-Computing/geopandas-cookbook/actions/workflows/ci.yml)
 
-
 ## Purpose and scope
 
 A **GeoPandas and Shapely cookbook for Python GIS and spatial data analysis**. Learn spatial joins, coordinate reference system (CRS) transformations, overlays, geometry validation, interpolation, and performance-aware vector workflows using synthetic datasets. It is designed for Python developers, GIS analysts, and data engineers; confirm geometry validity, CRS units, library versions, and dataset scale before applying a pattern to production data.
@@ -133,8 +132,6 @@ geopandas-cookbook/
 
 ## Validation
 
-### Validation
-
 ```bash
 pip install pytest
 pytest            # verifies all 13 examples exist, compile, and execute
@@ -158,8 +155,6 @@ The cookbook's examples and evaluation harness use synthetic, deterministic fixt
 
 ## Performance and operational limits
 
-### Performance and operational limits
-
 The scale benchmark records results for its stated synthetic workload and environment; it is not a general throughput or memory guarantee. Performance depends on feature count, geometry complexity, CRS, spatial-index behavior, data layout, dependency versions, and hardware. CI validates documented bounded examples and tests, not every production dataset or deployment.
 
 ### Scale benchmarking
@@ -182,8 +177,6 @@ Treat input datasets, file paths, and generated artifacts as untrusted. Review s
 
 ## Relationships
 
-### Relationships
-
 - **Complementary processing patterns:** [GDAL/OGR cookbook](https://github.com/ZQM-Computing/gdal-cookbook), [DuckDB Spatial cookbook](https://github.com/ZQM-Computing/duckdb-spatial-cookbook), and [PostGIS cookbook](https://github.com/ZQM-Computing/postgis-cookbook) cover adjacent stages; they are independently maintained and are not runtime dependencies.
 - **Portfolio index:** [geospatial-cookbooks](https://github.com/ZQM-Computing/geospatial-cookbooks) indexes the pattern repositories.
 
@@ -205,8 +198,6 @@ Treat input datasets, file paths, and generated artifacts as untrusted. Review s
 - [geospatial-cookbooks](https://github.com/ZQM-Computing/geospatial-cookbooks) — Umbrella index for ZQM Computing geospatial cookbooks
 
 ## Maintenance
-
-### Maintenance
 
 Maintained by ZQM Computing. See the [roadmap](docs/PRODUCT_ROADMAP.md) and current CI workflow for scope and commit-specific evidence. Benchmark figures and runtime-validation claims apply only to the documented fixture, dependency versions, and execution environment; revalidate after material changes.
 
