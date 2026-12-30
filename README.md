@@ -199,7 +199,7 @@ Treat input datasets, file paths, and generated artifacts as untrusted. Review s
 
 ## Maintenance
 
-Maintained by ZQM Computing. See the [roadmap](docs/PRODUCT_ROADMAP.md) and current CI workflow for scope and commit-specific evidence. Benchmark figures and runtime-validation claims apply only to the documented fixture, dependency versions, and execution environment; revalidate after material changes.
+Maintained by ZQM Computing. See the [roadmap](#roadmap) below and current CI workflow for scope and commit-specific evidence. Benchmark figures and runtime-validation claims apply only to the documented fixture, dependency versions, and execution environment; revalidate after material changes.
 
 ### Roadmap
 
