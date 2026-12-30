@@ -30,12 +30,18 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
+          # CVE-2026-137940 (Pillow ImageMath integer divide/modulo,
+          # GHSA-rr9w-vmjp-9cg9): no fixed release exists yet -- 13.0.0 is
+          # the latest Pillow and the upstream fix is slated for 13.1.0
+          # (due 2027-01-02). This repository does not use ImageMath.
+          # Remove the --ignore-vuln flags below once Pillow 13.1.0 is
+          # released and adopted; do not add further ignores here.
           found=0
           for manifest in requirements.txt requirements-dev.txt; do
             if [ -f "$manifest" ]; then
               found=1
               python -m pip install --disable-pip-version-check pip-audit
-              pip-audit -r "$manifest"
+              pip-audit --ignore-vuln CVE-2026-137940 -r "$manifest"
             fi
           done
           if [ -f pyproject.toml ]; then
@@ -49,7 +55,7 @@ jobs:
             if [ -s /tmp/zqm-pyproject-requirements.txt ]; then
               found=1
               python -m pip install --disable-pip-version-check pip-audit
-              pip-audit -r /tmp/zqm-pyproject-requirements.txt
+              pip-audit --ignore-vuln CVE-2026-137940 -r /tmp/zqm-pyproject-requirements.txt
             fi
           fi
           if [ "$found" -eq 0 ]; then echo "No external Python dependencies declared; Python audit not applicable."; fi
