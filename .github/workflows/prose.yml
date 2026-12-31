@@ -12,6 +12,7 @@ permissions:
 
 jobs:
   markdownlint:
+    if: ${{ github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository }}
     runs-on: [self-hosted, Linux, X64, zqm-linux]
     timeout-minutes: 30
     defaults:
@@ -24,6 +25,7 @@ jobs:
           globs: '**/*.md'
 
   links:
+    if: ${{ github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository }}
     # Keep the check context `links` to satisfy main branch protection.
     runs-on: [self-hosted, Linux, X64, zqm-linux]
     timeout-minutes: 30
@@ -36,6 +38,7 @@ jobs:
           args: --offline --no-progress --verbose '**/*.md'
 
   links-advisory:
+    if: ${{ github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository }}
     # Advisory only; keep this job out of required status checks.
     runs-on: [self-hosted, Linux, X64, zqm-linux]
     timeout-minutes: 30
